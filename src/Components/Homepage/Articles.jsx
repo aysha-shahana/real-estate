@@ -1,10 +1,8 @@
 import React from "react";
-
 import articleone from "../../assets/Imges/Articleone.jpg";
 import articletwo from "../../assets/Imges/Articletwo.jpg";
 import articletree from "../../assets/Imges/Articletree.jpg";
-import articlefor from "../../assets/Imges/Articlefor.jpg";
-
+import articlefor from "../../assets/Imges/articlefor.jpg";
 import styles from "../../assets/Articles.module.css";
 
 const article = [

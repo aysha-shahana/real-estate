@@ -13,7 +13,7 @@ const Secondcom = () => {
 
   // 3. Fetch data from backend on mount
   useEffect(() => {
-    axios.get(`${DJANGO_BASE_URL}/api/listings/`)
+    axios.get(`${DJANGO_BASE_URL}/api/rent/`)
       .then((response) => {
         setSecondcard(response.data);
         setLoading(false);
@@ -41,11 +41,7 @@ const Secondcom = () => {
 
         <div className="row g-4 mt-3">
           {secondcard.map((item) => {
-            // Ensure the image URL prefixes the backend host if it's a relative path
-            const imageUrl = item.image.startsWith('http') 
-              ? item.image 
-              : `${DJANGO_BASE_URL}${item.image}`;
-
+           const imageUrl = `${DJANGO_BASE_URL}${item.image}`;
             return (
               <div className="col-md-4" key={item.id}>
                 <div className="card shadow-sm p-3" style={{ borderRadius: "12px" }}>
